@@ -1,0 +1,609 @@
+Invoice ID,Date,Branch,City,Customer Type,Gender,Product Category,Unit Price,Quantity,Tax 5%,Total Sales,Payment Method,Rating
+INV-1580,2025-12-16,A,New York,Member,Male,Electronics,136.88,3,20.53,431.17,Digital Wallet,5.9
+INV-1100,2025-03-17,E,Miami,Member,Male,Snacks & Bakery,15.45,9,6.95,146.0,Digital Wallet,4.9
+INV-1468,2025-10-22,E,Miami,Member,Female,Snacks & Bakery,5.05,8,2.02,42.42,Credit Card,6.1
+INV-1563,2025-12-06,E,Miami,Normal,Female,Personal Care,28.7,4,5.74,120.54,Credit Card,6.4
+INV-1062,2025-02-25,E,Miami,Member,Female,Beverages,4.8,1,0.24,5.04,Digital Wallet,5.1
+INV-1255,2025-06-17,D,Houston,Member,Female,Groceries,37.53,7,13.14,275.85,Digital Wallet,9.4
+INV-1006,2025-01-03,E,Miami,Normal,Female,Beverages,16.99,6,5.1,107.04,Credit Card,6.3
+INV-1114,2025-03-28,D,Houston,Normal,Female,Snacks & Bakery,24.92,6,7.48,157.0,Credit Card,6.5
+INV-1498,2025-11-21,D,Houston,Member,Male,Household Supplies,32.68,6,9.8,205.88,Debit Card,4.8
+INV-1257,2025-06-12,E,Miami,Member,Male,Snacks & Bakery,9.87,2,0.99,20.73,Cash,9.2
+INV-1071,2025-02-16,E,Miami,Member,Male,Beverages,8.68,5,2.17,45.57,Digital Wallet,8.4
+INV-1065,2025-02-24,D,Houston,Normal,Male,Snacks & Bakery,6.81,1,0.34,7.15,Digital Wallet,7.4
+INV-1271,2025-06-24,C,Chicago,Normal,Male,Electronics,53.55,1,2.68,56.23,Digital Wallet,
+INV-1270,2025-06-09,C,Chicago,Member,Female,Beverages,9.59,2,0.96,20.14,Debit Card,9.6
+INV-1430,2025-10-23,C,Chicago,Normal,Male,Groceries,31.3,10,15.65,328.65,Digital Wallet,7.1
+INV-1144,2025-04-15,D,Houston,Normal,Male,Electronics,50.59,4,10.12,212.48,Cash,7.2
+INV-1367,2025-08-09,A,New York,Normal,Male,Beverages,11.39,3,1.71,35.88,Debit Card,5.8
+INV-1353,2025-08-28,B,Los Angeles,Member,Female,Personal Care,23.82,6,7.15,150.07,Credit Card,5.6
+INV-1441,2025-10-07,B,Los Angeles,Member,Male,Groceries,11.95,9,5.38,112.93,Credit Card,5.0
+INV-1331,2025-08-22,B,Los Angeles,Normal,Female,Groceries,26.19,4,5.24,110.0,Debit Card,9.4
+INV-1444,2025-10-17,A,New York,Member,Male,Household Supplies,18.77,9,8.45,177.38,Debit Card,5.3
+INV-1594,2025-12-07,A,New York,Member,Female,Groceries,39.15,10,19.58,411.08,Digital Wallet,6.3
+INV-1558,2025-12-17,D,Houston,Member,Female,Snacks & Bakery,23.57,10,11.79,247.49,Debit Card,5.9
+INV-1220,2025-05-16,A,New York,Normal,Female,Snacks & Bakery,4.24,10,2.12,44.52,Cash,9.2
+INV-1004,2025-01-04,A,New York,Member,Female,Personal Care,45.94,8,18.38,385.9,Debit Card,9.8
+INV-1496,2025-11-04,D,Houston,Normal,Female,Personal Care,53.4,10,26.7,560.7,,5.7
+INV-1136,2025-04-06,E,Miami,Normal,Female,Groceries,34.64,1,1.73,36.37,Credit Card,7.2
+INV-1252,2025-06-30,E,Miami,Normal,Male,Electronics,123.91,1,6.2,130.11,Digital Wallet,7.9
+INV-1086,2025-03-17,C,Chicago,Member,Male,Snacks & Bakery,23.1,10,11.55,242.55,Credit Card,5.3
+INV-1505,2025-11-25,A,New York,Normal,Female,Beverages,3.19,4,0.64,13.4,Debit Card,5.0
+INV-1414,2025-09-04,B,Los Angeles,Normal,Female,Household Supplies,47.94,8,19.18,402.7,Digital Wallet,7.8
+INV-1266,2025-06-05,B,Los Angeles,Normal,Male,Household Supplies,27.42,2,2.74,57.58,Credit Card,9.3
+INV-1111,2025-03-21,A,New York,Normal,Male,Personal Care,42.42,2,4.24,89.08,Digital Wallet,6.2
+INV-1464,2025-10-18,A,New York,Normal,Male,Household Supplies,59.07,9,26.58,558.21,Cash,8.6
+INV-1275,2025-06-22,D,Houston,Member,Female,Snacks & Bakery,9.45,5,2.36,49.61,Digital Wallet,5.2
+INV-1497,2025-11-11,E,Miami,Member,Female,Snacks & Bakery,26.41,8,10.56,221.84,Credit Card,5.1
+INV-1013,2025-01-11,A,New York,Member,Female,Groceries,33.88,5,8.47,177.87,Digital Wallet,8.7
+INV-1485,2025-11-12,A,New York,Member,Female,Beverages,14.79,10,7.4,155.3,Debit Card,6.2
+INV-1325,2025-07-02,C,Chicago,Member,Male,Groceries,43.41,1,2.17,45.58,Debit Card,9.5
+INV-1428,2025-10-30,C,Chicago,Normal,Male,Household Supplies,34.78,10,17.39,365.19,Digital Wallet,5.2
+INV-1038,2025-01-08,C,Chicago,Member,Female,Snacks & Bakery,23.49,4,4.7,98.66,Digital Wallet,9.8
+INV-1591,2025-12-31,B,Los Angeles,Normal,Male,Snacks & Bakery,28.97,1,1.45,30.42,Cash,5.8
+INV-1054,2025-02-15,C,Chicago,Normal,Female,Household Supplies,40.13,3,6.02,126.41,Digital Wallet,6.9
+INV-1084,2025-03-14,A,New York,Member,Male,Snacks & Bakery,25.49,2,2.55,53.53,Credit Card,8.8
+INV-1211,2025-05-06,B,Los Angeles,Member,Female,Personal Care,48.78,5,12.2,256.1,Cash,5.8
+INV-1489,2025-11-01,D,Houston,Normal,Female,Snacks & Bakery,15.32,2,1.53,32.17,Credit Card,6.4
+INV-1018,2025-01-07,E,Miami,Normal,Male,Household Supplies,31.94,6,9.58,201.22,Debit Card,7.1
+INV-1042,2025-01-31,D,Houston,Member,Female,Personal Care,47.65,6,14.29,300.19,Digital Wallet,
+INV-1374,2025-08-15,E,Miami,Member,Female,Groceries,10.99,10,5.5,115.4,Cash,8.7
+INV-1469,2025-10-08,A,New York,Member,Female,Beverages,23.19,1,1.16,24.35,Credit Card,8.1
+INV-1189,2025-05-27,C,Chicago,Member,Female,Personal Care,29.15,9,13.12,275.47,Debit Card,9.3
+INV-1388,2025-09-22,C,Chicago,Normal,Male,Groceries,44.98,6,13.49,283.37,Cash,7.5
+INV-1419,2025-09-08,C,Chicago,Normal,Female,Groceries,38.06,10,19.03,399.63,Credit Card,7.8
+INV-1575,2025-12-23,E,Miami,Normal,Female,Snacks & Bakery,29.37,3,4.41,92.52,Cash,7.4
+INV-1284,2025-07-17,A,New York,Member,Female,Snacks & Bakery,10.03,7,3.51,73.72,Cash,5.8
+INV-1540,2025-12-03,C,Chicago,Member,Female,Electronics,85.41,5,21.35,448.4,Debit Card,5.7
+INV-1191,2025-05-10,A,New York,Member,Male,Beverages,23.7,5,5.93,124.43,Digital Wallet,6.1
+INV-1500,2025-11-11,B,Los Angeles,Normal,Female,Groceries,34.85,4,6.97,146.37,Debit Card,5.5
+INV-1205,2025-05-17,B,Los Angeles,Normal,Male,Beverages,16.49,3,2.47,51.94,Debit Card,7.6
+INV-1595,2025-12-30,A,New York,Member,Male,Groceries,16.38,10,8.19,171.99,Cash,7.7
+INV-1194,2025-05-25,C,Chicago,Normal,Female,Personal Care,9.42,9,4.24,89.02,Credit Card,9.4
+INV-1096,2025-03-03,B,Los Angeles,Normal,Female,Beverages,20.33,5,5.08,106.73,Digital Wallet,5.9
+INV-1543,2025-12-02,D,Houston,Member,Male,Groceries,24.41,2,2.44,51.26,Credit Card,8.1
+INV-1317,2025-07-07,A,New York,Member,Female,Electronics,102.86,5,25.71,540.01,Digital Wallet,7.0
+INV-1173,2025-05-02,B,,Member,Male,Household Supplies,47.66,8,19.06,400.34,Cash,8.9
+INV-1599,2025-12-23,C,Chicago,Normal,Female,Electronics,124.78,3,18.72,393.06,Debit Card,9.6
+INV-1097,2025-03-10,D,Houston,Normal,Female,Snacks & Bakery,15.61,8,6.24,131.12,Debit Card,7.3
+INV-1378,2025-09-27,D,Houston,Member,Female,Household Supplies,47.67,4,9.53,200.21,Credit Card,9.8
+INV-1105,2025-03-05,A,New York,Member,Male,Groceries,8.16,7,2.86,59.98,Cash,6.0
+INV-1405,2025-09-25,C,Chicago,Member,Male,Personal Care,38.72,1,1.94,40.66,Credit Card,5.4
+INV-1326,2025-07-24,C,Chicago,Member,Male,Electronics,112.03,3,16.8,352.89,Digital Wallet,7.7
+INV-1569,2025-12-23,A,New York,Member,Male,Groceries,25.03,8,10.01,210.25,Cash,8.4
+INV-1536,2025-11-25,A,New York,Member,Male,Personal Care,23.91,1,1.2,25.11,Credit Card,12.5
+INV-1576,2025-12-06,B,Los Angeles,Normal,Male,Groceries,38.58,3,5.79,121.53,Cash,8.4
+INV-1518,2025-11-18,A,New York,Normal,Male,Groceries,29.72,2,2.97,62.41,Cash,9.0
+INV-1297,2025-07-14,A,New York,Member,Male,Household Supplies,54.3,10,27.15,570.15,Debit Card,6.2
+INV-1052,2025-02-01,E,Miami,Normal,Male,Household Supplies,22.04,9,9.92,208.28,Debit Card,7.3
+INV-1484,2025-11-24,D,Houston,Normal,Male,Electronics,77.5,2,7.75,162.75,Cash,6.1
+INV-1087,2025-03-31,D,Houston,Normal,Male,Snacks & Bakery,21.48,5,5.37,112.77,Cash,8.4
+INV-1083,2025-03-23,B,Los Angeles,Normal,Male,Personal Care,51.42,10,25.71,539.91,Cash,9.3
+INV-1118,2025-03-18,A,New York,Member,Female,Personal Care,42.15,7,14.75,309.8,Cash,9.1
+INV-1585,2025-12-29,B,Los Angeles,Normal,Female,Groceries,16.78,1,0.84,17.62,Cash,9.1
+INV-1401,2025-09-25,D,Houston,Member,Male,Personal Care,19.69,6,5.91,124.05,Credit Card,5.3
+INV-1311,2025-07-24,A,New York,Normal,Female,Personal Care,28.79,4,5.76,120.92,Credit Card,5.0
+INV-1251,2025-06-24,C,Chicago,Member,Male,Household Supplies,29.37,3,4.41,92.52,Cash,7.3
+INV-1027,2025-01-07,B,Los Angeles,Normal,Male,Household Supplies,13.14,10,6.57,137.97,Debit Card,9.2
+INV-1152,2025-04-26,E,Miami,Member,Male,Electronics,57.26,2,5.73,120.25,Cash,9.9
+INV-1327,2025-07-04,C,Chicago,Normal,Male,Groceries,25.63,1,1.28,26.91,Digital Wallet,4.9
+INV-1438,2025-10-28,A,New York,Normal,Female,Groceries,,5,,,Cash,4.7
+INV-1243,2025-06-14,C,Chicago,Member,Male,Beverages,10.27,2,1.03,21.57,Digital Wallet,9.1
+INV-1392,2025-09-13,D,Houston,Normal,Male,Beverages,18.69,9,8.41,176.62,Cash,6.9
+INV-1309,2025-07-08,B,Los Angeles,Normal,Male,Groceries,19.7,5,4.93,103.43,Credit Card,8.4
+INV-1390,2025-09-23,E,Miami,Normal,Male,Groceries,35.62,1,1.78,37.4,Digital Wallet,8.6
+INV-1064,2025-02-08,A,New York,Normal,Male,Electronics,65.62,3,9.84,206.7,Credit Card,
+INV-1113,2025-03-16,E,Miami,Member,Female,Household Supplies,35.76,2,3.58,75.1,Credit Card,9.7
+INV-1542,2025-12-22,C,Chicago,Normal,Female,Beverages,17.1,2,1.71,35.91,Credit Card,7.9
+INV-1439,2025-10-13,B,Los Angeles,Normal,Female,Snacks & Bakery,5.4,5,1.35,28.35,Credit Card,8.9
+INV-1011,2025-01-16,A,New York,Member,Male,Groceries,11.4,7,3.99,83.79,Cash,6.8
+INV-1138,2025-04-05,A,New York,Normal,Male,Beverages,17.56,8,7.02,147.5,Cash,6.6
+INV-1230,2025-06-22,A,New York,Normal,Male,Snacks & Bakery,15.58,1,0.78,16.36,Debit Card,7.1
+INV-1577,2025-12-29,E,Miami,Normal,Female,Electronics,133.38,3,20.01,420.15,Credit Card,5.5
+INV-1471,2025-10-13,B,Los Angeles,Normal,Male,Electronics,77.63,2,7.76,163.02,Debit Card,6.3
+INV-1578,2025-12-05,A,New York,Normal,Female,Personal Care,36.78,10,18.39,386.19,Credit Card,8.0
+INV-1031,2025-01-30,A,New York,Member,Male,Groceries,13.53,5,3.38,71.03,Credit Card,6.6
+INV-1090,2025-03-25,C,Chicago,Member,Female,Beverages,5.55,7,1.94,40.79,Digital Wallet,9.0
+INV-1433,2025-10-21,A,New York,Member,Female,Personal Care,51.3,3,7.7,161.6,Digital Wallet,8.1
+INV-1557,2025-12-30,A,New York,Normal,Female,Groceries,25.98,6,7.79,163.67,Debit Card,5.3
+INV-1334,2025-08-10,B,Los Angeles,Member,Female,Household Supplies,50.44,6,15.13,317.77,Debit Card,6.0
+INV-1104,2025-03-23,E,Miami,Member,Female,Snacks & Bakery,5.2,1,0.26,5.46,Credit Card,6.7
+INV-1373,2025-08-27,C,Chicago,Member,Male,Groceries,27.25,9,12.26,257.51,Credit Card,6.2
+INV-1203,2025-05-27,E,Miami,Normal,Male,Groceries,8.87,6,2.66,55.88,Digital Wallet,6.2
+INV-1161,2025-04-15,C,Chicago,Normal,Female,Groceries,14.57,8,5.83,122.39,Digital Wallet,5.5
+INV-1193,2025-05-06,C,Chicago,Normal,Female,Household Supplies,41.0,1,2.05,43.05,Credit Card,9.3
+INV-1372,2025-08-07,D,Houston,Member,Female,Groceries,32.33,4,6.47,135.79,Digital Wallet,8.0
+INV-1321,2025-07-23,A,New York,Member,Female,Electronics,118.3,3,17.75,372.65,Credit Card,5.4
+INV-1525,2025-11-29,C,Chicago,Member,Male,Household Supplies,45.53,7,15.94,334.65,Credit Card,5.2
+INV-1407,2025-09-22,C,Chicago,Normal,Male,Electronics,129.86,5,32.46,681.76,Cash,5.1
+INV-1415,2025-09-26,A,New York,Member,Male,Snacks & Bakery,25.95,2,2.6,54.5,Debit Card,7.8
+INV-1182,2025-05-02,C,Chicago,Normal,Female,Beverages,19.79,10,9.9,207.8,,6.4
+INV-1488,2025-11-06,A,New York,Member,Female,Household Supplies,43.77,1,2.19,45.96,Credit Card,9.7
+INV-1127,2025-04-14,D,Houston,Member,Female,Groceries,8.23,10,4.12,86.42,Credit Card,5.4
+INV-1110,2025-03-26,B,Los Angeles,Normal,Female,Personal Care,41.88,3,6.28,131.92,Cash,9.1
+INV-1215,2025-05-09,D,Houston,Member,Female,Snacks & Bakery,22.1,3,3.31,69.61,Credit Card,8.6
+INV-1320,2025-07-14,A,New York,Normal,Male,Beverages,19.32,3,2.9,60.86,Credit Card,8.1
+INV-1079,2025-03-16,A,New York,Normal,Male,Groceries,37.45,5,9.36,196.61,Credit Card,5.8
+INV-1017,2025-01-25,C,Chicago,Member,Female,Snacks & Bakery,8.29,9,3.73,78.34,Digital Wallet,7.0
+INV-1209,2025-05-07,A,New York,Member,Male,Electronics,60.39,5,15.1,317.05,Digital Wallet,9.5
+INV-1420,2025-09-06,C,Chicago,Member,Female,Snacks & Bakery,5.95,8,2.38,49.98,Credit Card,6.5
+INV-1432,2025-10-14,C,Chicago,Normal,Female,Household Supplies,40.13,6,12.04,252.82,Cash,9.3
+INV-1130,2025-04-14,D,Houston,Member,Female,Personal Care,25.59,3,3.84,80.61,Cash,7.2
+INV-1235,2025-06-05,D,Houston,Member,Male,Household Supplies,63.82,8,25.53,536.09,Cash,7.6
+INV-1260,2025-06-29,C,Chicago,Member,Male,Personal Care,21.18,9,9.53,200.15,Cash,5.0
+INV-1449,2025-10-04,A,New York,Normal,Male,Personal Care,17.91,4,3.58,75.22,Digital Wallet,6.7
+INV-1551,2025-12-08,C,Chicago,Member,Female,Beverages,12.95,7,4.53,95.18,Credit Card,5.0
+INV-1586,2025-12-15,D,Houston,Member,Male,Groceries,28.42,9,12.79,268.57,Credit Card,6.9
+INV-1263,2025-06-23,D,Houston,Member,Female,Groceries,22.48,2,2.25,47.21,Debit Card,8.7
+INV-1301,2025-07-03,C,Chicago,Normal,Male,Electronics,114.98,3,17.25,362.19,Debit Card,7.0
+INV-1044,2025-02-20,E,Miami,Member,Male,Beverages,18.59,1,0.93,19.52,Debit Card,8.9
+INV-1249,2025-06-19,E,Miami,Normal,Male,Beverages,23.56,10,11.78,247.38,Cash,6.0
+INV-1286,2025-07-25,D,Houston,Normal,Male,Household Supplies,39.53,6,11.86,249.04,Credit Card,6.8
+INV-1416,2025-09-26,C,Chicago,Member,Female,Household Supplies,43.62,3,6.54,137.4,Debit Card,
+INV-1078,2025-02-10,B,Los Angeles,Member,Male,Snacks & Bakery,10.56,8,4.22,88.7,Credit Card,5.1
+INV-1186,2025-05-18,C,Chicago,Normal,Male,Household Supplies,61.0,3,9.15,192.15,Digital Wallet,7.1
+INV-1043,2025-02-09,A,New York,Normal,Female,Groceries,28.86,6,8.66,181.82,Cash,6.1
+INV-1075,2025-02-07,B,Los Angeles,Normal,Male,Groceries,34.54,5,8.63,181.33,Cash,9.5
+INV-1582,2025-12-11,E,Miami,Normal,Female,Electronics,44.18,4,8.84,185.56,Cash,6.5
+INV-1204,2025-05-31,B,Los Angeles,Member,Female,Electronics,44.53,2,4.45,93.51,Cash,8.9
+INV-1458,2025-10-20,D,Houston,Member,Male,Personal Care,34.66,1,1.73,36.39,Digital Wallet,9.6
+INV-1085,2025-03-20,D,Houston,Normal,Female,Electronics,86.87,3,13.03,273.64,Cash,9.3
+INV-1454,2025-10-03,B,Los Angeles,Normal,Female,Beverages,17.54,8,7.02,147.34,Credit Card,5.6
+INV-1369,2025-08-18,B,Los Angeles,Normal,Male,Personal Care,47.52,-2,21.38,449.06,Debit Card,7.2
+INV-1132,2025-04-18,C,Chicago,Normal,Female,Beverages,17.64,7,6.17,129.65,Digital Wallet,8.2
+INV-1210,2025-05-28,D,Houston,Normal,Male,Electronics,96.09,4,19.22,403.58,Debit Card,6.1
+INV-1231,2025-06-15,C,Chicago,Normal,Female,Household Supplies,31.78,1,1.59,33.37,Digital Wallet,7.4
+INV-1360,2025-08-13,B,Los Angeles,Member,Female,Household Supplies,41.79,4,8.36,175.52,Credit Card,5.2
+INV-1137,2025-04-13,B,Los Angeles,Member,Female,Beverages,10.14,10,5.07,106.47,Cash,9.3
+INV-1377,2025-09-02,B,Los Angeles,Normal,Male,Groceries,24.01,5,6.0,126.05,Digital Wallet,4.6
+INV-1014,2025-01-17,E,Miami,Normal,Female,Household Supplies,37.92,4,7.58,159.26,Credit Card,8.4
+INV-1225,2025-06-24,C,Chicago,Member,Female,Personal Care,10.92,2,1.09,22.93,Debit Card,5.6
+INV-1080,2025-03-18,D,Houston,Normal,Male,Household Supplies,30.92,8,12.37,259.73,Credit Card,7.5
+INV-1400,2025-09-14,B,Los Angeles,Normal,Female,Groceries,26.35,6,7.91,166.01,Digital Wallet,9.0
+INV-1431,2025-10-13,B,Los Angeles,Normal,Male,Beverages,24.2,5,6.05,127.05,Debit Card,5.2
+INV-1258,2025-06-25,A,New York,Member,Female,Personal Care,10.64,1,0.53,11.17,Cash,5.2
+INV-1548,2025-12-08,C,Chicago,Normal,Female,Household Supplies,52.15,10,26.08,547.58,Debit Card,6.8
+INV-1162,2025-04-22,E,Miami,Normal,Female,Household Supplies,52.8,9,23.76,498.96,Debit Card,9.4
+INV-1345,2025-08-18,D,Houston,Normal,Female,Electronics,118.14,3,17.72,372.14,Digital Wallet,7.1
+INV-1063,2025-02-12,A,New York,Member,Male,Household Supplies,62.23,4,12.45,261.37,Digital Wallet,8.0
+INV-1480,2025-11-06,C,Chicago,Normal,Male,Snacks & Bakery,17.82,2,1.78,37.42,Credit Card,7.9
+INV-1157,2025-04-27,E,Miami,Normal,Male,Personal Care,27.9,6,8.37,175.77,Credit Card,6.1
+INV-1134,2025-04-04,D,Houston,Normal,Female,Household Supplies,63.6,10,31.8,667.8,Cash,7.8
+INV-1178,2025-05-03,B,Los Angeles,Normal,Male,Electronics,72.12,1,3.61,75.73,Credit Card,6.0
+INV-1368,2025-08-15,B,Los Angeles,Normal,Male,Groceries,32.86,2,3.29,69.01,Credit Card,6.3
+INV-1535,2025-11-09,C,Chicago,Member,Male,Groceries,6.68,8,2.67,56.11,Cash,5.6
+INV-1507,2025-11-14,A,New York,Normal,Female,Beverages,11.81,8,4.72,99.2,Credit Card,5.2
+INV-1135,2025-04-01,C,Chicago,Normal,Female,Groceries,15.93,5,3.98,83.63,Digital Wallet,6.3
+INV-1283,2025-07-26,D,,Member,Female,Personal Care,39.83,3,5.97,125.46,Digital Wallet,8.6
+INV-1021,2025-01-30,E,Miami,Normal,Male,Household Supplies,54.41,4,10.88,228.52,Credit Card,7.9
+INV-1276,2025-07-28,D,Houston,Member,Female,Groceries,17.11,5,4.28,89.83,Cash,8.4
+INV-1513,2025-11-12,B,Los Angeles,Member,Female,Snacks & Bakery,13.91,5,3.48,73.03,Debit Card,9.7
+INV-1149,2025-04-21,B,Los Angeles,Member,Male,Beverages,4.63,8,1.85,38.89,Debit Card,5.1
+INV-1029,2025-01-04,E,Miami,Normal,Male,Personal Care,27.7,10,13.85,290.85,Cash,6.1
+INV-1516,2025-11-28,E,Miami,Normal,Female,Electronics,58.39,1,2.92,61.31,Credit Card,5.7
+INV-1181,2025-05-31,A,New York,Normal,Female,Groceries,7.69,6,2.31,48.45,Debit Card,9.3
+INV-1124,2025-04-01,B,Los Angeles,Normal,Female,Groceries,15.61,3,2.34,49.17,Digital Wallet,7.2
+INV-1427,2025-10-07,A,New York,Normal,Male,Electronics,118.14,3,17.72,372.14,Credit Card,6.6
+INV-1010,2025-01-24,C,Chicago,Member,Female,Snacks & Bakery,14.38,4,2.88,60.4,Digital Wallet,5.5
+INV-1009,2025-01-13,B,Los Angeles,Member,Female,Groceries,24.97,8,9.99,209.75,Credit Card,5.5
+INV-1365,2025-08-05,A,New York,Member,Male,Beverages,17.56,10,8.78,184.38,Debit Card,5.3
+INV-1198,2025-05-31,B,Los Angeles,Normal,Male,Snacks & Bakery,27.46,6,8.24,173.0,Digital Wallet,8.2
+INV-1253,2025-06-25,A,New York,Member,Male,Groceries,11.04,4,2.21,46.37,Debit Card,6.7
+INV-1460,2025-10-11,B,Los Angeles,Normal,Male,Groceries,-15.5,4,5.96,125.08,Credit Card,6.8
+INV-1069,2025-02-24,C,Chicago,Normal,Female,Electronics,122.57,5,30.64,643.49,Credit Card,8.8
+INV-1129,2025-04-04,D,Houston,Member,Male,Electronics,128.81,4,25.76,541.0,Credit Card,7.1
+INV-1450,2025-10-04,A,New York,Normal,Female,Personal Care,52.17,3,7.83,164.34,Credit Card,8.2
+INV-1476,2025-10-31,B,Los Angeles,Normal,Male,Snacks & Bakery,22.93,5,5.73,120.38,Digital Wallet,5.6
+INV-1188,2025-05-18,A,New York,Normal,Male,Beverages,24.99,8,10.0,209.92,Debit Card,8.4
+INV-1128,2025-04-20,C,Chicago,Normal,Female,Beverages,16.14,5,4.04,84.74,Debit Card,7.6
+INV-1148,2025-04-19,C,Chicago,Normal,Female,Snacks & Bakery,20.31,3,3.05,63.98,Debit Card,6.9
+INV-1597,2025-12-25,B,Los Angeles,Normal,Female,Electronics,52.2,3,7.83,164.43,Credit Card,6.6
+INV-1547,2025-12-03,E,Miami,Normal,Male,Groceries,14.24,7,4.98,104.66,Credit Card,7.2
+INV-1256,2025-06-04,E,Miami,Member,Male,Groceries,26.06,6,7.82,164.18,Credit Card,6.8
+INV-1383,2025-09-22,A,New York,Member,Female,Groceries,39.82,10,19.91,418.11,Debit Card,6.6
+INV-1355,2025-08-26,B,Los Angeles,Normal,Male,Beverages,19.15,5,4.79,100.54,Credit Card,8.2
+INV-1302,2025-07-19,A,New York,Normal,Male,Household Supplies,35.21,6,10.56,221.82,Digital Wallet,8.6
+INV-1245,2025-06-26,D,Houston,Normal,Male,Electronics,126.95,3,19.04,399.89,Credit Card,9.1
+INV-1116,2025-03-01,C,Chicago,Normal,Female,Snacks & Bakery,9.76,2,0.98,20.5,Cash,6.9
+INV-1453,2025-10-25,D,Houston,Member,Male,Beverages,14.06,5,3.52,73.82,Digital Wallet,6.3
+INV-1592,2025-12-15,C,Chicago,Member,Male,Personal Care,31.19,4,6.24,131.0,Cash,7.2
+INV-1131,2025-04-03,D,Houston,Member,Male,Household Supplies,30.5,3,4.58,96.08,Debit Card,7.8
+INV-1217,2025-05-22,D,Houston,Member,Male,Electronics,133.5,4,26.7,560.7,Debit Card,5.8
+INV-1293,2025-07-02,B,Los Angeles,Member,Male,Household Supplies,41.11,8,16.44,345.32,Debit Card,5.4
+INV-1395,2025-09-28,B,Los Angeles,Normal,Female,Beverages,15.88,8,6.35,133.39,Digital Wallet,6.9
+INV-1109,2025-03-13,B,Los Angeles,Normal,Male,Snacks & Bakery,23.37,5,5.84,122.69,Digital Wallet,5.7
+INV-1337,2025-08-27,D,Houston,Normal,Male,Household Supplies,28.03,2,2.8,58.86,Cash,9.4
+INV-1349,2025-08-28,A,New York,Member,Female,Household Supplies,48.37,10,24.19,507.89,Credit Card,8.4
+INV-1259,2025-06-28,B,Los Angeles,Normal,Male,Snacks & Bakery,27.9,4,5.58,117.18,Credit Card,
+INV-1573,2025-12-31,D,Houston,Normal,Male,Electronics,97.29,4,19.46,408.62,Digital Wallet,9.1
+INV-1526,2025-11-21,A,New York,Normal,Female,Beverages,19.34,5,4.84,101.54,Debit Card,8.9
+INV-1272,2025-06-20,B,Los Angeles,Normal,Female,Beverages,20.94,10,10.47,219.87,Credit Card,6.1
+INV-1459,2025-10-18,B,Los Angeles,Normal,Female,Personal Care,19.78,4,3.96,83.08,Cash,7.0
+INV-1508,2025-11-19,D,Houston,Normal,Female,Household Supplies,40.54,7,14.19,297.97,Credit Card,8.6
+INV-1022,2025-01-12,B,Los Angeles,Member,Male,Personal Care,54.26,2,5.43,113.95,Credit Card,8.5
+INV-1379,2025-09-15,D,Houston,Member,Female,Personal Care,12.2,8,4.88,102.48,Credit Card,9.0
+INV-1560,2025-12-13,C,Chicago,Normal,Male,Household Supplies,36.45,4,7.29,153.09,Debit Card,7.8
+INV-1169,2025-04-21,D,Houston,Member,Male,Household Supplies,37.49,9,16.87,354.28,Credit Card,7.4
+INV-1329,2025-08-26,B,Los Angeles,Normal,Female,Beverages,24.38,4,4.88,102.4,Cash,7.3
+INV-1227,2025-06-05,C,Chicago,Member,Female,Electronics,94.92,4,18.98,398.66,Digital Wallet,8.9
+INV-1185,2025-05-03,B,Los Angeles,Normal,Female,Snacks & Bakery,25.07,6,7.52,157.94,Cash,8.1
+INV-1467,2025-10-22,A,New York,Normal,Male,Household Supplies,17.72,3,2.66,55.82,Credit Card,9.3
+INV-1391,2025-09-20,B,Los Angeles,Member,Male,Household Supplies,46.05,5,11.51,241.76,Credit Card,6.9
+INV-1166,2025-04-03,B,Los Angeles,Member,Male,Household Supplies,45.75,3,6.86,144.11,,6.3
+INV-1490,2025-11-20,A,New York,Member,Female,Personal Care,32.49,10,16.25,341.15,Credit Card,8.7
+INV-1483,2025-11-16,D,Houston,Normal,Male,Beverages,22.29,7,7.8,163.83,Credit Card,4.5
+INV-1035,2025-01-30,D,Houston,Member,Female,Household Supplies,12.42,6,3.73,78.25,Digital Wallet,8.0
+INV-1532,2025-11-08,D,Houston,Member,Female,Household Supplies,15.17,4,3.03,63.71,Debit Card,8.3
+INV-1172,2025-05-01,B,Los Angeles,Member,Male,Household Supplies,44.55,10,22.28,467.78,Cash,6.5
+INV-1224,2025-06-05,C,Chicago,Normal,Male,Beverages,8.18,5,2.04,42.94,Digital Wallet,6.0
+INV-1370,2025-08-28,E,Miami,Normal,Male,Electronics,47.9,1,2.4,50.3,Debit Card,9.1
+INV-1313,2025-07-08,C,Chicago,Normal,Female,Household Supplies,47.98,5,12.0,251.9,Credit Card,7.6
+INV-1322,2025-07-25,E,Miami,Normal,Male,Household Supplies,11.61,7,4.06,85.33,Credit Card,4.8
+INV-1356,2025-08-31,D,Houston,Normal,Male,Groceries,17.73,10,8.87,186.17,Credit Card,7.4
+INV-1093,2025-03-20,D,Houston,Normal,Female,Personal Care,33.96,2,3.4,71.32,Credit Card,8.8
+INV-1335,2025-08-31,A,New York,Normal,Male,Groceries,11.57,8,4.63,97.19,Credit Card,5.1
+INV-1216,2025-05-08,A,New York,Normal,Male,Personal Care,10.47,7,3.66,76.95,Credit Card,6.9
+INV-1515,2025-11-06,B,Los Angeles,Member,Female,Household Supplies,43.3,7,15.16,318.26,Credit Card,7.1
+INV-1143,2025-04-19,B,Los Angeles,Normal,Female,Groceries,5.83,6,1.75,36.73,Credit Card,9.3
+INV-1049,2025-02-26,D,Houston,Normal,Female,Electronics,103.29,3,15.49,325.36,Credit Card,9.4
+INV-1299,2025-07-04,A,New York,Normal,Female,Snacks & Bakery,29.8,3,4.47,93.87,Cash,5.2
+INV-1596,2025-12-31,B,Los Angeles,Normal,Male,Groceries,16.97,6,5.09,106.91,Digital Wallet,8.7
+INV-1408,2025-09-04,D,Houston,Member,Male,Household Supplies,55.73,4,11.15,234.07,Debit Card,6.9
+INV-1362,2025-08-03,C,Chicago,Normal,Male,Beverages,24.68,8,9.87,207.31,Cash,6.7
+INV-1572,2025-12-01,E,Miami,Normal,Male,Groceries,40.89,3,6.13,128.8,Credit Card,6.4
+INV-1446,2025-10-27,D,Houston,Normal,Male,Personal Care,28.95,10,14.48,303.98,Digital Wallet,5.7
+INV-1292,2025-07-16,B,Los Angeles,Member,Female,Electronics,48.27,1,2.41,50.68,Digital Wallet,5.9
+INV-1511,2025-11-27,C,Chicago,Member,Female,Beverages,10.93,9,4.92,103.29,Digital Wallet,6.1
+INV-1300,2025-07-05,D,Houston,Normal,Female,Electronics,97.74,3,14.66,307.88,Cash,6.4
+INV-1196,2025-05-15,A,New York,Normal,Female,Snacks & Bakery,12.3,6,3.69,77.49,Digital Wallet,5.2
+INV-1280,2025-07-08,C,Chicago,Member,Male,Electronics,79.11,5,19.78,415.33,Cash,5.6
+INV-1202,2025-05-13,A,New York,Normal,Female,Personal Care,11.46,9,5.16,108.3,Debit Card,7.3
+INV-1523,2025-11-01,A,New York,Normal,Male,Beverages,13.32,1,0.67,13.99,Cash,7.0
+INV-1315,2025-07-16,C,Chicago,Member,Male,Snacks & Bakery,,3,,,Debit Card,9.1
+INV-1466,2025-10-12,B,Los Angeles,Normal,Female,Groceries,25.04,2,2.5,52.58,Debit Card,7.1
+INV-1571,2025-12-21,B,Los Angeles,Normal,Female,Household Supplies,44.42,7,15.55,326.49,Digital Wallet,8.7
+INV-1057,2025-02-14,B,Los Angeles,Member,Male,Groceries,21.81,10,10.91,229.01,Digital Wallet,4.9
+INV-1184,2025-05-09,D,Houston,Normal,Male,Snacks & Bakery,11.42,8,4.57,95.93,Credit Card,5.2
+INV-1290,2025-07-18,D,Houston,Normal,Male,Personal Care,31.01,3,4.65,97.68,Credit Card,8.8
+INV-1409,2025-09-06,A,New York,Member,Male,Personal Care,30.59,4,6.12,128.48,Credit Card,8.2
+INV-1190,2025-05-25,C,Chicago,Normal,Male,Electronics,131.07,1,6.55,137.62,Digital Wallet,7.1
+INV-1312,2025-07-25,A,New York,Normal,Female,Snacks & Bakery,12.18,3,1.83,38.37,Credit Card,7.8
+INV-1151,2025-04-24,E,Miami,Member,Male,Beverages,13.46,3,2.02,42.4,Digital Wallet,7.1
+INV-1413,2025-09-21,A,New York,Member,Female,Snacks & Bakery,10.98,2,1.1,23.06,Debit Card,6.5
+INV-1517,2025-11-09,E,Miami,Normal,Male,Groceries,20.88,2,2.09,43.85,Credit Card,9.0
+INV-1262,2025-06-19,A,New York,Normal,Female,Personal Care,33.41,7,11.69,245.56,Digital Wallet,5.2
+INV-1005,2025-01-13,A,New York,Member,Female,Personal Care,41.11,1,2.06,43.17,Cash,8.7
+INV-1046,2025-02-04,D,Houston,Member,Female,Personal Care,23.33,5,5.83,122.48,Debit Card,5.8
+INV-1177,2025-05-13,B,Los Angeles,Member,Female,Beverages,20.54,5,5.14,107.84,Digital Wallet,8.5
+INV-1440,2025-10-28,E,Miami,Normal,Female,Household Supplies,40.06,10,20.03,420.63,Credit Card,8.2
+INV-1156,2025-04-22,B,Los Angeles,Normal,Male,Beverages,11.29,6,3.39,71.13,Digital Wallet,7.9
+INV-1154,2025-04-21,C,Chicago,Member,Male,Personal Care,26.17,5,6.54,137.39,Cash,8.1
+INV-1163,2025-04-27,A,New York,Normal,Female,Groceries,24.22,6,7.27,152.59,Debit Card,5.0
+INV-1436,2025-10-05,A,New York,Member,Female,Household Supplies,18.85,5,4.71,98.96,Cash,5.5
+INV-1101,2025-03-05,B,Los Angeles,Normal,Male,Groceries,36.26,5,9.07,190.37,Credit Card,8.0
+INV-1503,2025-11-12,C,Chicago,Member,Female,Electronics,138.44,5,34.61,726.81,Credit Card,5.9
+INV-1200,2025-05-15,E,Miami,Member,Female,Groceries,16.25,10,8.12,170.62,Digital Wallet,8.1
+INV-1150,2025-04-27,B,Los Angeles,Normal,Male,Personal Care,31.83,8,12.73,267.37,Cash,9.4
+INV-1336,2025-08-12,E,Miami,Member,Female,Electronics,125.25,1,6.26,131.51,Credit Card,8.3
+INV-1232,2025-06-02,B,Los Angeles,Normal,Male,Snacks & Bakery,5.79,8,2.32,48.64,Credit Card,6.6
+INV-1445,2025-10-08,E,Miami,Normal,Female,Beverages,7.81,10,3.9,82.0,Debit Card,9.6
+INV-1076,2025-02-17,C,Chicago,Normal,Male,Beverages,10.94,5,2.74,57.44,Credit Card,7.2
+INV-1001,2025-01-21,A,New York,Normal,Male,Groceries,34.46,9,15.51,325.65,Credit Card,
+INV-1072,2025-02-09,C,Chicago,Member,Male,Groceries,33.8,8,13.52,283.92,Debit Card,6.0
+INV-1112,2025-03-14,A,New York,Member,Female,Electronics,131.35,2,13.13,275.83,Credit Card,9.0
+INV-1589,2025-12-24,D,Houston,Member,Male,Beverages,11.37,3,1.71,35.82,Digital Wallet,7.7
+INV-1541,2025-12-01,C,Chicago,Member,Male,Beverages,4.39,9,1.98,41.49,Digital Wallet,5.8
+INV-1254,2025-06-20,C,Chicago,Normal,Female,Personal Care,8.74,9,3.93,82.59,Debit Card,4.6
+INV-1502,2025-11-04,E,Miami,Normal,Female,Personal Care,43.92,9,19.76,415.04,Digital Wallet,8.8
+INV-1195,2025-05-16,A,New York,Normal,Female,Beverages,4.61,1,0.23,4.84,Credit Card,6.6
+INV-1056,2025-02-10,A,New York,Member,Male,Groceries,14.25,3,2.14,44.89,Cash,5.1
+INV-1036,2025-01-09,A,New York,Member,Female,Personal Care,13.26,3,1.99,41.77,Debit Card,9.1
+INV-1343,2025-08-06,B,Los Angeles,Member,Male,Groceries,29.77,4,5.95,125.03,Cash,7.3
+INV-1512,2025-11-01,B,Los Angeles,Member,Male,Personal Care,38.54,9,17.34,364.2,Credit Card,8.8
+INV-1091,2025-03-01,C,Chicago,Normal,Female,Groceries,25.74,10,12.87,270.27,Digital Wallet,7.7
+INV-1418,2025-09-19,A,New York,Normal,Female,Electronics,108.82,5,27.21,571.31,Credit Card,7.9
+INV-1380,2025-09-24,C,Chicago,Member,Female,Household Supplies,38.34,3,5.75,120.77,Credit Card,8.4
+INV-1546,2025-12-14,D,Houston,Normal,Male,Household Supplies,24.62,1,1.23,25.85,Cash,8.8
+INV-1545,2025-12-21,C,Chicago,Normal,Male,Electronics,103.89,-1,15.58,327.25,Debit Card,9.3
+INV-1238,2025-06-23,E,Miami,Member,Male,Electronics,63.43,2,6.34,133.2,Digital Wallet,8.8
+INV-1403,2025-09-29,D,Houston,Member,Female,Beverages,7.15,7,2.5,52.55,Credit Card,5.9
+INV-1402,2025-09-17,C,Chicago,Member,Male,Beverages,9.4,9,4.23,88.83,Cash,6.5
+INV-1442,2025-10-09,C,Chicago,Member,Female,Groceries,23.65,3,3.55,74.5,Credit Card,9.5
+INV-1375,2025-08-31,A,New York,Member,Male,Household Supplies,57.71,6,17.31,363.57,Digital Wallet,6.1
+INV-1426,2025-10-04,A,New York,Member,Male,Household Supplies,50.84,7,17.79,373.67,Credit Card,7.9
+INV-1040,2025-01-26,A,New York,Member,Male,Beverages,3.85,8,1.54,32.34,Credit Card,9.0
+INV-1529,2025-11-08,A,New York,Member,Male,Beverages,9.85,8,3.94,82.74,Digital Wallet,7.2
+INV-1593,2025-12-14,B,Los Angeles,Normal,Male,Beverages,15.04,10,7.52,157.92,Cash,8.7
+INV-1531,2025-11-29,D,Houston,Normal,Male,Groceries,35.73,4,7.15,150.07,Debit Card,9.5
+INV-1176,2025-05-02,E,Miami,Member,Male,Household Supplies,34.03,7,11.91,250.12,Digital Wallet,9.4
+INV-1539,2025-11-16,A,New York,Member,Female,Beverages,13.3,10,6.65,139.65,,7.6
+INV-1223,2025-06-25,A,New York,Normal,Female,Household Supplies,38.34,2,3.83,80.51,Debit Card,5.0
+INV-1221,2025-05-11,B,Los Angeles,Normal,Female,Snacks & Bakery,7.49,9,3.37,70.78,Debit Card,5.5
+INV-1566,2025-12-18,C,Chicago,Member,Female,Personal Care,54.64,1,2.73,57.37,Debit Card,9.4
+INV-1107,2025-03-06,A,New York,Normal,Female,Personal Care,27.94,5,6.98,146.68,Debit Card,6.0
+INV-1510,2025-11-16,B,Los Angeles,Normal,Male,Beverages,18.19,1,0.91,19.1,Credit Card,5.8
+INV-1357,2025-08-30,C,Chicago,Member,Male,Groceries,44.3,3,6.65,139.55,Cash,9.7
+INV-1410,2025-09-30,A,New York,Normal,Female,Groceries,8.6,9,3.87,81.27,Credit Card,8.2
+INV-1247,2025-06-13,E,Miami,Normal,Female,Beverages,14.74,6,4.42,92.86,Credit Card,6.3
+INV-1082,2025-03-08,A,New York,Member,Male,Electronics,108.94,4,21.79,457.55,Credit Card,6.0
+INV-1281,2025-07-01,C,Chicago,Member,Male,Groceries,42.63,3,6.39,134.28,Debit Card,6.5
+INV-1125,2025-04-24,A,New York,Member,Female,Electronics,50.91,5,12.73,267.28,Credit Card,7.9
+INV-1318,2025-07-13,A,New York,Member,Male,Beverages,9.82,9,4.42,92.8,Digital Wallet,9.8
+INV-1123,2025-03-09,E,Miami,Member,Male,Electronics,119.85,1,5.99,125.84,Cash,4.9
+INV-1212,2025-05-08,B,Los Angeles,Member,Female,Household Supplies,48.77,8,19.51,409.67,Credit Card,6.6
+INV-1303,2025-07-13,A,New York,Member,Male,Electronics,72.29,3,10.84,227.71,Credit Card,7.7
+INV-1206,2025-05-27,B,Los Angeles,Member,Female,Household Supplies,26.49,1,1.32,27.81,Debit Card,8.2
+INV-1479,2025-10-13,B,Los Angeles,Member,Male,Electronics,130.93,4,26.19,549.91,Digital Wallet,7.9
+INV-1452,2025-10-15,C,Chicago,Member,Male,Beverages,5.6,1,0.28,5.88,Cash,8.0
+INV-1155,2025-04-30,C,Chicago,Member,Male,Personal Care,14.65,6,4.4,92.3,Credit Card,8.1
+INV-1423,2025-09-18,C,Chicago,Normal,Female,Snacks & Bakery,18.62,8,7.45,156.41,Digital Wallet,6.4
+INV-1333,2025-08-19,A,New York,Member,Female,Groceries,27.71,7,9.7,203.67,Cash,5.5
+INV-1285,2025-07-22,B,Los Angeles,Member,Male,Electronics,82.96,1,4.15,87.11,Cash,5.8
+INV-1404,2025-09-05,A,New York,Member,Male,Groceries,33.44,1,1.67,35.11,Debit Card,8.1
+INV-1411,2025-09-29,B,Los Angeles,Member,Female,Beverages,4.1,3,0.62,12.92,Digital Wallet,9.1
+INV-1208,2025-05-19,C,Chicago,Member,Female,Groceries,32.23,1,1.61,33.84,Cash,8.4
+INV-1437,2025-10-02,D,Houston,Member,Male,Beverages,12.96,10,6.48,136.08,Digital Wallet,8.6
+INV-1581,2025-12-22,E,Miami,Normal,Male,Groceries,43.19,8,17.28,362.8,Digital Wallet,
+INV-1066,2025-02-13,B,Los Angeles,Normal,Male,Personal Care,47.04,4,9.41,197.57,Credit Card,8.4
+INV-1295,2025-07-04,D,Houston,Normal,Male,Beverages,24.98,8,9.99,209.83,Credit Card,8.9
+INV-1522,2025-11-18,B,Los Angeles,Member,Male,Household Supplies,34.3,6,10.29,216.09,Debit Card,5.6
+INV-1179,2025-05-15,C,Chicago,Member,Female,Beverages,3.93,6,1.18,24.76,Cash,7.0
+INV-1145,2025-04-13,E,Miami,Normal,Male,Beverages,6.7,9,3.02,63.32,Cash,7.2
+INV-1530,2025-11-26,A,New York,Member,Male,Groceries,36.03,2,3.6,75.66,Debit Card,5.7
+INV-1237,2025-06-20,D,Houston,Normal,Male,Beverages,4.48,10,2.24,47.04,Credit Card,7.5
+INV-1246,2025-06-07,E,Miami,Normal,Male,Household Supplies,51.49,4,10.3,216.26,Cash,8.1
+INV-1434,2025-10-31,A,New York,Normal,Female,Household Supplies,51.84,9,23.33,489.89,Debit Card,7.4
+INV-1553,2025-12-27,E,Miami,Normal,Male,Groceries,23.41,3,3.51,73.74,Credit Card,6.4
+INV-1527,2025-11-06,A,New York,Member,Female,Personal Care,20.79,10,10.4,218.3,Debit Card,6.4
+INV-1034,2025-01-24,C,Chicago,Member,Male,Household Supplies,21.2,5,5.3,111.3,Debit Card,6.1
+INV-1016,2025-01-27,D,Houston,Member,Male,Snacks & Bakery,28.62,2,2.86,60.1,Cash,9.0
+INV-1250,2025-06-07,B,Los Angeles,Member,Male,Electronics,105.46,3,15.82,332.2,Credit Card,9.0
+INV-1233,2025-06-25,A,New York,Normal,Female,Beverages,22.61,8,9.04,189.92,Digital Wallet,9.1
+INV-1167,2025-04-27,C,,Normal,Female,Electronics,40.53,1,2.03,42.56,Credit Card,5.6
+INV-1538,2025-11-07,A,New York,Member,Male,Beverages,3.87,8,1.55,32.51,Debit Card,7.6
+INV-1341,2025-08-29,C,Chicago,Normal,Male,Snacks & Bakery,25.56,6,7.67,161.03,Credit Card,9.3
+INV-1537,2025-11-23,C,Chicago,Member,Female,Groceries,44.27,6,13.28,278.9,Digital Wallet,7.0
+INV-1094,2025-03-04,B,Los Angeles,Member,Male,Electronics,111.66,5,27.91,586.21,Cash,6.9
+INV-1570,2025-12-02,A,New York,Member,Female,Electronics,114.44,1,5.72,120.16,Debit Card,6.6
+INV-1187,2025-05-04,E,Miami,Normal,Male,Household Supplies,11.45,9,5.15,108.2,Cash,6.9
+INV-1133,2025-04-10,C,Chicago,Member,Male,Groceries,24.29,2,2.43,51.01,Debit Card,7.6
+INV-1397,2025-09-10,B,Los Angeles,Normal,Male,Groceries,13.01,7,4.55,95.62,Digital Wallet,9.1
+INV-1501,2025-11-24,A,New York,Member,Male,Groceries,14.99,10,7.5,157.4,Debit Card,8.8
+INV-1520,2025-11-28,E,Miami,Normal,Female,Snacks & Bakery,18.06,5,4.51,94.81,Debit Card,5.2
+INV-1119,2025-03-20,B,Los Angeles,Normal,Male,Personal Care,18.21,8,7.28,152.96,Digital Wallet,8.9
+INV-1241,2025-06-16,A,New York,Member,Female,Household Supplies,27.53,7,9.64,202.35,Debit Card,6.3
+INV-1386,2025-09-22,A,New York,Normal,Male,Personal Care,8.4,5,2.1,44.1,Cash,9.3
+INV-1364,2025-08-30,D,Houston,Member,Female,Beverages,5.11,7,1.79,37.56,Cash,9.1
+INV-1330,2025-08-26,A,New York,Member,Female,Groceries,26.66,1,1.33,27.99,Digital Wallet,4.8
+INV-1351,2025-08-02,A,New York,Member,Male,Groceries,24.12,6,7.24,151.96,Digital Wallet,5.8
+INV-1504,2025-11-19,A,New York,Member,Female,Electronics,94.08,5,23.52,493.92,Debit Card,9.2
+INV-1234,2025-06-13,A,New York,Normal,Male,Personal Care,24.35,3,3.65,76.7,Digital Wallet,6.5
+INV-1050,2025-02-08,D,Houston,Member,Male,Groceries,6.85,8,2.74,57.54,Cash,8.7
+INV-1528,2025-11-05,A,New York,Member,Male,Snacks & Bakery,11.33,3,1.7,35.69,Cash,8.5
+INV-1358,2025-08-27,D,Houston,Normal,Female,Electronics,66.52,2,6.65,139.69,Cash,6.3
+INV-1048,2025-02-07,B,Los Angeles,Normal,Female,Electronics,84.22,2,8.42,176.86,Debit Card,8.5
+INV-1493,2025-11-09,D,Houston,Member,Female,Electronics,60.03,1,3.0,63.03,Cash,5.1
+INV-1291,2025-07-20,A,New York,Member,Male,Electronics,59.51,4,11.9,249.94,Digital Wallet,7.4
+INV-1600,2025-12-12,E,Miami,Normal,Female,Electronics,103.19,4,20.64,433.4,Digital Wallet,9.0
+INV-1387,2025-09-23,E,Miami,Normal,Female,Snacks & Bakery,26.14,8,10.46,219.58,Credit Card,6.9
+INV-1041,2025-01-15,B,Los Angeles,Normal,Male,Groceries,31.4,7,10.99,230.79,Credit Card,8.9
+INV-1274,2025-06-11,B,Los Angeles,Normal,Female,Beverages,23.51,4,4.7,98.74,Cash,7.3
+INV-1506,2025-11-12,C,Chicago,Member,Female,Groceries,23.85,10,11.93,250.43,Debit Card,5.7
+INV-1462,2025-10-11,A,New York,Member,Female,Beverages,,6,,,Digital Wallet,7.2
+INV-1487,2025-11-12,D,Houston,Member,Male,Household Supplies,46.26,4,9.25,194.29,Debit Card,8.4
+INV-1102,2025-03-21,A,New York,Member,Female,Snacks & Bakery,20.3,8,8.12,170.52,Digital Wallet,5.0
+INV-1555,2025-12-26,C,Chicago,Member,Male,Personal Care,22.12,10,11.06,232.26,Debit Card,8.8
+INV-1422,2025-09-03,E,Miami,Member,Male,Snacks & Bakery,23.38,1,1.17,24.55,Credit Card,6.9
+INV-1183,2025-05-11,C,Chicago,Member,Male,Groceries,12.44,9,5.6,117.56,Debit Card,7.7
+INV-1552,2025-12-10,C,Chicago,Member,Female,Groceries,44.38,4,8.88,186.4,Digital Wallet,4.9
+INV-1229,2025-06-02,D,Houston,Normal,Male,Personal Care,15.04,6,4.51,94.75,Digital Wallet,6.8
+INV-1587,2025-12-15,A,New York,Member,Male,Snacks & Bakery,6.34,6,1.9,39.94,Cash,9.4
+INV-1354,2025-08-31,B,Los Angeles,Normal,Female,Personal Care,16.19,9,7.29,153.0,Cash,9.2
+INV-1533,2025-11-10,E,Miami,Member,Male,Household Supplies,40.23,2,4.02,84.48,Credit Card,8.1
+INV-1304,2025-07-19,E,Miami,Normal,Male,Groceries,30.05,8,12.02,252.42,Credit Card,-1.0
+INV-1306,2025-07-28,E,Miami,Member,Female,Beverages,11.18,3,1.68,35.22,Credit Card,8.0
+INV-1429,2025-10-16,A,New York,Normal,Female,Household Supplies,36.56,9,16.45,345.49,Digital Wallet,9.1
+INV-1092,2025-03-25,A,New York,Member,Male,Snacks & Bakery,15.39,8,6.16,129.28,Credit Card,9.8
+INV-1201,2025-05-16,B,Los Angeles,Member,Male,Electronics,128.25,3,19.24,403.99,Digital Wallet,6.7
+INV-1219,2025-05-28,E,Miami,Normal,Male,Electronics,123.76,1,6.19,129.95,Digital Wallet,6.5
+INV-1475,2025-10-19,C,Chicago,Member,Male,Snacks & Bakery,7.82,3,1.17,24.63,Credit Card,5.7
+INV-1028,2025-01-17,A,New York,Normal,Male,Household Supplies,13.77,2,1.38,28.92,Cash,5.7
+INV-1197,2025-05-12,C,Chicago,Member,Male,Electronics,66.75,2,6.68,140.18,Credit Card,5.1
+INV-1055,2025-02-09,D,Houston,Normal,Female,Household Supplies,38.67,4,7.73,162.41,Credit Card,4.9
+INV-1417,2025-09-29,B,Los Angeles,Member,Female,Personal Care,8.58,9,3.86,81.08,Digital Wallet,7.7
+INV-1346,2025-08-13,B,Los Angeles,Member,Male,Groceries,37.43,5,9.36,196.51,Credit Card,
+INV-1242,2025-06-06,D,Houston,Member,Male,Beverages,18.57,8,7.43,155.99,Digital Wallet,7.7
+INV-1015,2025-01-18,E,Miami,Normal,Male,Personal Care,30.96,2,3.1,65.02,Digital Wallet,9.0
+INV-1067,2025-02-28,D,Houston,Normal,Male,Beverages,12.42,6,3.73,78.25,Credit Card,7.8
+INV-1514,2025-11-28,A,New York,Normal,Female,Electronics,101.23,4,20.25,425.17,Digital Wallet,4.9
+INV-1228,2025-06-27,A,New York,Member,Male,Electronics,92.82,3,13.92,292.38,Credit Card,7.7
+INV-1277,2025-07-26,B,Los Angeles,Member,Female,Personal Care,33.12,7,11.59,243.43,Debit Card,8.8
+INV-1174,2025-05-03,D,Houston,Normal,Male,Beverages,3.96,4,0.79,16.63,Digital Wallet,6.1
+INV-1314,2025-07-07,D,Houston,Member,Male,Household Supplies,53.66,4,10.73,225.37,Debit Card,5.4
+INV-1461,2025-10-20,C,Chicago,Normal,Male,Personal Care,25.13,6,7.54,158.32,Digital Wallet,5.4
+INV-1562,2025-12-03,A,New York,Member,Female,Beverages,10.06,10,5.03,105.63,Cash,8.7
+INV-1088,2025-03-06,C,Chicago,Normal,Female,Groceries,28.41,8,11.36,238.64,Digital Wallet,6.9
+INV-1126,2025-04-24,D,Houston,Normal,Female,Electronics,136.4,1,6.82,143.22,Digital Wallet,8.8
+INV-1294,2025-07-04,B,Los Angeles,Normal,Female,Electronics,115.68,4,23.14,485.86,Debit Card,9.5
+INV-1146,2025-04-07,E,Miami,Member,Male,Groceries,10.86,4,2.17,45.61,Credit Card,5.6
+INV-1412,2025-09-12,D,Houston,Member,Male,Groceries,35.33,1,1.77,37.1,Credit Card,5.5
+INV-1361,2025-08-28,A,New York,Member,Female,Snacks & Bakery,5.93,3,0.89,18.68,Digital Wallet,5.6
+INV-1073,2025-02-16,C,Chicago,Member,Male,Groceries,13.86,4,2.77,58.21,Credit Card,7.8
+INV-1139,2025-04-07,D,Houston,Member,Female,Groceries,32.13,10,16.07,337.37,Debit Card,8.2
+INV-1451,2025-10-02,A,New York,Member,Female,Personal Care,35.02,4,7.0,147.08,Digital Wallet,6.9
+INV-1282,2025-07-26,A,New York,Member,Female,Groceries,33.88,8,13.55,284.59,Credit Card,6.3
+INV-1521,2025-11-23,C,Chicago,Normal,Female,Personal Care,37.89,10,18.95,397.85,Debit Card,7.8
+INV-1278,2025-07-12,D,Houston,Normal,Male,Groceries,14.93,6,4.48,94.06,Credit Card,7.6
+INV-1492,2025-11-20,C,Chicago,Normal,Male,Personal Care,0.0,1,1.25,26.16,Digital Wallet,4.9
+INV-1470,2025-10-04,D,Houston,Member,Female,Household Supplies,24.48,9,11.02,231.34,Cash,6.7
+INV-1264,2025-06-20,B,Los Angeles,Normal,Male,Personal Care,44.83,8,17.93,376.57,Debit Card,6.3
+INV-1287,2025-07-09,D,Houston,Member,Female,Personal Care,36.73,10,18.37,385.67,Credit Card,6.6
+INV-1319,2025-07-05,C,Chicago,Member,Male,Beverages,12.62,4,2.52,53.0,Credit Card,5.2
+INV-1008,2025-01-30,C,Chicago,Normal,Female,Household Supplies,52.68,4,10.54,221.26,Digital Wallet,8.6
+INV-1059,2025-02-26,C,Chicago,Member,Male,Beverages,13.68,7,4.79,100.55,Credit Card,8.3
+INV-1141,2025-04-10,B,Los Angeles,Member,Female,Groceries,20.21,4,4.04,84.88,Debit Card,9.1
+INV-1081,2025-03-14,B,Los Angeles,Normal,Male,Snacks & Bakery,9.4,4,1.88,39.48,Credit Card,4.9
+INV-1077,2025-02-09,A,New York,Member,Female,Personal Care,13.94,8,5.58,117.1,Credit Card,4.9
+INV-1561,2025-12-07,C,Chicago,Normal,Male,Beverages,8.86,7,3.1,65.12,Credit Card,9.2
+INV-1061,2025-02-03,C,Chicago,Member,Female,Groceries,15.41,6,4.62,97.08,Credit Card,6.5
+INV-1556,2025-12-30,D,Houston,Member,Female,Electronics,126.78,2,12.68,266.24,Digital Wallet,9.1
+INV-1226,2025-06-22,C,Chicago,Normal,Female,Personal Care,38.02,5,9.51,199.61,Debit Card,5.6
+INV-1396,2025-09-28,C,Chicago,Normal,Male,Electronics,59.45,1,2.97,62.42,Digital Wallet,6.4
+INV-1164,2025-04-28,C,Chicago,Member,Male,Household Supplies,25.0,9,11.25,236.25,Credit Card,7.0
+INV-1273,2025-06-23,A,New York,Member,Female,Snacks & Bakery,11.58,8,4.63,97.27,Digital Wallet,8.8
+INV-1142,2025-04-26,B,Los Angeles,Member,Male,Electronics,85.98,1,4.3,90.28,Digital Wallet,7.7
+INV-1147,2025-04-25,C,Chicago,Member,Female,Electronics,96.37,5,24.09,505.94,Debit Card,9.5
+INV-1099,2025-03-02,B,Los Angeles,Member,Female,Beverages,17.6,3,2.64,55.44,Debit Card,5.0
+INV-1103,2025-03-03,A,New York,Normal,Female,Snacks & Bakery,23.42,7,8.2,172.14,Digital Wallet,8.4
+INV-1165,2025-04-30,A,New York,Member,Female,Snacks & Bakery,14.79,7,5.18,108.71,,6.0
+INV-1108,2025-03-13,E,Miami,Member,Female,Personal Care,35.02,5,8.76,183.86,Credit Card,9.0
+INV-1457,2025-10-24,D,Houston,Normal,Male,Electronics,104.59,5,26.15,549.1,Credit Card,5.4
+INV-1328,2025-08-15,E,Miami,Normal,Female,Beverages,15.17,1,0.76,15.93,Debit Card,6.0
+INV-1465,2025-10-19,B,Los Angeles,Normal,Male,Personal Care,33.54,9,15.09,316.95,Debit Card,8.5
+INV-1389,2025-09-10,B,Los Angeles,Member,Male,Beverages,9.08,6,2.72,57.2,Digital Wallet,6.1
+INV-1296,2025-07-03,B,Los Angeles,Normal,Male,Groceries,34.5,6,10.35,217.35,Digital Wallet,7.6
+INV-1584,2025-12-18,B,Los Angeles,Normal,Female,Electronics,103.06,1,5.15,108.21,Credit Card,6.7
+INV-1482,2025-11-26,C,Chicago,Normal,Female,Personal Care,42.85,10,21.43,449.93,Credit Card,5.2
+INV-1382,2025-09-15,A,New York,Member,Male,Beverages,21.12,9,9.5,199.58,Debit Card,9.5
+INV-1338,2025-08-13,C,Chicago,Normal,Female,Household Supplies,19.56,7,6.85,143.77,Digital Wallet,7.3
+INV-1393,2025-09-22,B,Los Angeles,Member,Male,Household Supplies,58.21,3,8.73,183.36,Credit Card,7.2
+INV-1267,2025-06-15,B,Los Angeles,Member,Male,Groceries,22.24,9,10.01,210.17,Debit Card,6.9
+INV-1053,2025-02-28,A,New York,Member,Female,Personal Care,54.43,10,27.21,571.51,Credit Card,8.7
+INV-1024,2025-01-30,A,New York,Normal,Male,Groceries,44.97,1,2.25,47.22,Digital Wallet,9.2
+INV-1456,2025-10-28,C,Chicago,Member,Male,Personal Care,26.52,9,11.93,250.61,Digital Wallet,6.4
+INV-1240,2025-06-22,C,Chicago,Member,Female,Groceries,42.94,3,6.44,135.26,Cash,7.0
+INV-1171,2025-04-17,E,Miami,Member,Male,Beverages,13.34,7,4.67,98.05,Digital Wallet,6.1
+INV-1045,2025-02-22,D,Houston,Normal,Male,Beverages,4.54,6,1.36,28.6,Cash,7.9
+INV-1499,2025-11-27,B,Los Angeles,Member,Female,Personal Care,46.59,2,4.66,97.84,Debit Card,5.7
+INV-1305,2025-07-06,B,Los Angeles,Member,Female,Groceries,32.54,3,4.88,102.5,Digital Wallet,6.3
+INV-1435,2025-10-22,D,Houston,Normal,Female,Snacks & Bakery,14.98,1,0.75,15.73,Debit Card,4.6
+INV-1352,2025-08-05,B,Los Angeles,Member,Female,Groceries,10.91,3,1.64,34.37,Digital Wallet,9.1
+INV-1023,2025-01-26,E,Miami,Member,Male,Electronics,54.02,2,5.4,113.44,Credit Card,6.1
+INV-1478,2025-10-06,C,,Member,Male,Household Supplies,28.85,8,11.54,242.34,Cash,5.2
+INV-1559,2025-12-10,D,Houston,Member,Female,Groceries,27.86,1,1.39,29.25,Debit Card,6.1
+INV-1003,2025-01-09,D,Houston,Member,Male,Personal Care,23.99,3,3.6,75.57,Credit Card,8.7
+INV-1060,2025-02-13,D,Houston,Normal,Male,Snacks & Bakery,17.89,7,6.26,131.49,Cash,7.9
+INV-1268,2025-06-01,A,New York,Normal,Female,Snacks & Bakery,4.32,7,1.51,31.75,Debit Card,4.9
+INV-1443,2025-10-20,A,New York,Normal,Female,Electronics,97.27,3,14.59,306.4,Credit Card,8.1
+INV-1366,2025-08-07,A,New York,Member,Male,Electronics,51.55,4,10.31,216.51,Debit Card,9.4
+INV-1567,2025-12-17,A,New York,Member,Female,Groceries,32.86,5,8.22,172.52,Credit Card,8.1
+INV-1236,2025-06-18,B,Los Angeles,Member,Female,Beverages,9.06,2,0.91,19.03,Credit Card,8.2
+INV-1019,2025-01-04,A,New York,Member,Male,Personal Care,18.82,4,3.76,79.04,Credit Card,8.4
+INV-1371,2025-08-26,C,Chicago,Normal,Male,Groceries,35.29,3,5.29,111.16,Digital Wallet,5.4
+INV-1106,2025-03-30,C,Chicago,Member,Female,Electronics,106.68,4,21.34,448.06,Digital Wallet,8.3
+INV-1544,2025-12-13,C,Chicago,Member,Female,Groceries,13.83,2,1.38,29.04,Credit Card,9.5
+INV-1565,2025-12-01,B,Los Angeles,Normal,Female,Electronics,42.27,2,4.23,88.77,Digital Wallet,5.6
+INV-1265,2025-06-13,B,Los Angeles,Normal,Female,Groceries,29.74,4,5.95,124.91,Cash,4.9
+INV-1481,2025-11-29,C,Chicago,Normal,Female,Electronics,77.04,1,3.85,80.89,Cash,6.7
+INV-1421,2025-09-09,A,New York,Member,Female,Electronics,63.5,4,12.7,266.7,Debit Card,7.7
+INV-1051,2025-02-15,B,Los Angeles,Normal,Male,Household Supplies,31.12,7,10.89,228.73,Credit Card,7.8
+INV-1447,2025-10-02,D,Houston,Member,Male,Beverages,14.89,5,3.72,78.17,Credit Card,
+INV-1394,2025-09-24,B,Los Angeles,Normal,Male,Snacks & Bakery,27.39,2,2.74,57.52,Credit Card,5.6
+INV-1074,2025-02-16,C,Chicago,Member,Female,Beverages,12.98,5,3.25,68.15,Credit Card,5.4
+INV-1168,2025-04-05,C,Chicago,Normal,Female,Groceries,16.52,5,4.13,86.73,Credit Card,5.7
+INV-1398,2025-09-15,A,New York,Normal,Male,Household Supplies,36.82,3,5.52,115.98,Credit Card,4.8
+INV-1159,2025-04-17,D,Houston,Normal,Male,Personal Care,49.19,10,24.59,516.49,Credit Card,6.4
+INV-1269,2025-06-29,C,Chicago,Normal,Male,Personal Care,15.97,7,5.59,117.38,Credit Card,5.9
+INV-1448,2025-10-25,B,Los Angeles,Normal,Female,Electronics,69.64,2,6.96,146.24,Credit Card,4.9
+INV-1376,2025-08-21,C,Chicago,Normal,Male,Groceries,21.12,10,10.56,221.76,Cash,8.0
+INV-1248,2025-06-29,C,Chicago,Member,Female,Household Supplies,27.61,4,5.52,115.96,Debit Card,6.9
+INV-1473,2025-10-09,A,New York,Member,Female,Personal Care,46.4,4,9.28,194.88,Debit Card,6.5
+INV-1175,2025-05-10,C,Chicago,Normal,Female,Beverages,19.57,4,3.91,82.19,Credit Card,8.9
+INV-1098,2025-03-18,B,Los Angeles,Normal,Male,Snacks & Bakery,10.21,0,3.57,75.04,Credit Card,8.5
+INV-1158,2025-04-07,B,Los Angeles,Normal,Male,Groceries,10.5,2,1.05,22.05,Credit Card,8.5
+INV-1495,2025-11-30,B,Los Angeles,Member,Male,Electronics,50.65,1,2.53,53.18,Debit Card,6.5
+INV-1026,2025-01-13,B,Los Angeles,Normal,Female,Beverages,18.33,9,8.25,173.22,Cash,7.0
+INV-1455,2025-10-24,B,Los Angeles,Normal,Female,Snacks & Bakery,7.75,6,2.33,48.83,Digital Wallet,4.6
+INV-1095,2025-03-16,E,Miami,Member,Male,Beverages,23.28,9,10.48,220.0,Digital Wallet,5.5
+INV-1583,2025-12-31,D,Houston,Normal,Male,Electronics,85.16,1,4.26,89.42,Digital Wallet,5.8
+INV-1039,2025-01-26,A,New York,Member,Male,Household Supplies,28.27,7,9.89,207.78,Digital Wallet,9.2
+INV-1384,2025-09-27,E,Miami,Normal,Male,Beverages,11.5,3,1.73,36.23,Digital Wallet,8.5
+INV-1115,2025-03-09,C,Chicago,Member,Female,Personal Care,46.65,6,13.99,293.89,Credit Card,6.0
+INV-1568,2025-12-01,A,New York,Normal,Female,Snacks & Bakery,4.5,7,1.58,33.08,,6.4
+INV-1524,2025-11-25,C,Chicago,Member,Female,Household Supplies,42.84,1,2.14,44.98,Debit Card,5.8
+INV-1222,2025-06-04,B,Los Angeles,Normal,Female,Household Supplies,10.77,6,3.23,67.85,Digital Wallet,7.4
+INV-1310,2025-07-25,E,Miami,Normal,Male,Groceries,27.53,10,13.77,289.07,Cash,6.7
+INV-1463,2025-10-12,D,Houston,Member,Male,Groceries,29.27,5,7.32,153.67,Digital Wallet,5.5
+INV-1381,2025-09-13,A,New York,Normal,Male,Groceries,40.01,4,8.0,168.04,Digital Wallet,5.8
+INV-1244,2025-06-03,C,Chicago,Normal,Male,Beverages,17.82,10,8.91,187.11,Credit Card,4.9
+INV-1509,2025-11-24,A,New York,Normal,Male,Electronics,53.45,5,13.36,280.61,Debit Card,6.1
+INV-1089,2025-03-14,B,Los Angeles,Normal,Male,Beverages,18.26,5,4.57,95.87,Cash,6.5
+INV-1554,2025-12-19,A,New York,Member,Female,Groceries,20.99,4,4.2,88.16,Cash,8.5
+INV-1279,2025-07-19,E,Miami,Normal,Female,Snacks & Bakery,12.62,7,4.42,92.76,Credit Card,5.0
+INV-1033,2025-01-21,C,Chicago,Normal,Female,Snacks & Bakery,6.69,3,1.0,21.07,Credit Card,9.0
+INV-1323,2025-07-23,E,Miami,Normal,Female,Electronics,76.01,4,15.2,319.24,Digital Wallet,5.4
+INV-1579,2025-12-12,A,New York,Normal,Male,Electronics,100.47,3,15.07,316.48,Credit Card,6.5
+INV-1120,2025-03-04,E,Miami,Member,Female,Groceries,16.04,2,1.6,33.68,Digital Wallet,9.0
+INV-1192,2025-05-21,E,Miami,Member,Female,Personal Care,12.39,3,1.86,39.03,Cash,7.8
+INV-1399,2025-09-15,B,Los Angeles,Normal,Male,Personal Care,15.45,2,1.54,32.44,Credit Card,6.7
+INV-1170,2025-04-08,D,Houston,Member,Male,Personal Care,19.31,7,6.76,141.93,Credit Card,8.2
+INV-1385,2025-09-07,E,Miami,Normal,Male,Beverages,12.01,1,0.6,12.61,Digital Wallet,9.4
+INV-1348,2025-08-30,D,Houston,Normal,Male,Personal Care,54.19,7,18.97,398.3,Debit Card,8.8
+INV-1032,2025-01-03,E,Miami,Member,Male,Electronics,94.32,3,14.15,297.11,Cash,9.8
+INV-1288,2025-07-15,C,Chicago,Normal,Female,Snacks & Bakery,19.34,3,2.9,60.92,Credit Card,5.7
+INV-1153,2025-04-17,C,Chicago,Member,Female,Snacks & Bakery,14.07,6,4.22,88.64,Cash,5.1
+INV-1068,2025-02-01,D,Houston,Normal,Male,Electronics,76.22,4,15.24,320.12,Cash,6.7
+INV-1363,2025-08-21,A,New York,Normal,Male,Groceries,18.24,4,3.65,76.61,Debit Card,7.3
+INV-1340,2025-08-12,D,Houston,Normal,Male,Personal Care,20.16,2,2.02,42.34,Credit Card,4.8
+INV-1214,2025-05-12,E,Miami,Normal,Female,Groceries,43.21,2,4.32,90.74,Debit Card,6.8
+INV-1020,2025-01-02,A,New York,Normal,Female,Groceries,14.52,8,5.81,121.97,Credit Card,5.2
+INV-1549,2025-12-22,B,Los Angeles,Member,Male,Electronics,90.47,2,9.05,189.99,Debit Card,7.9
+INV-1324,2025-07-06,B,Los Angeles,Member,Male,Groceries,25.35,1,1.27,26.62,Digital Wallet,4.9
+INV-1307,2025-07-24,D,Houston,Member,Male,Household Supplies,10.06,8,4.02,84.5,Credit Card,7.8
+INV-1534,2025-11-07,B,Los Angeles,Member,Male,Snacks & Bakery,10.14,7,3.55,74.53,Credit Card,5.7
+INV-1058,2025-02-25,C,Chicago,Member,Female,Beverages,11.58,7,4.05,85.11,Debit Card,8.5
+INV-1590,2025-12-22,E,Miami,Member,Male,Groceries,33.48,7,11.72,246.08,Credit Card,8.5
+INV-1474,2025-10-04,C,Chicago,Member,Male,Personal Care,38.42,7,13.45,282.39,Credit Card,5.0
+INV-1344,2025-08-29,C,Chicago,Member,Female,Beverages,12.22,9,5.5,115.48,Credit Card,
+INV-1550,2025-12-30,B,Los Angeles,Member,Female,Household Supplies,32.68,7,11.44,240.2,Digital Wallet,6.4
+INV-1472,2025-10-28,B,Los Angeles,Normal,Male,Electronics,53.9,2,5.39,113.19,Credit Card,7.1
+INV-1160,2025-04-06,A,New York,Normal,Male,Household Supplies,12.4,6,3.72,78.12,Cash,5.7
+INV-1494,2025-11-03,C,Chicago,Normal,Female,Beverages,20.94,4,4.19,87.95,Cash,5.5
+INV-1140,2025-04-02,A,New York,Normal,Male,Groceries,17.06,4,3.41,71.65,Digital Wallet,8.4
+INV-1037,2025-01-19,C,Chicago,Member,Male,Beverages,22.78,1,1.14,23.92,Digital Wallet,5.9
+INV-1486,2025-11-22,B,Los Angeles,Member,Female,Groceries,27.36,8,10.94,229.82,Credit Card,6.4
+INV-1491,2025-11-06,C,Chicago,Member,Male,Household Supplies,61.19,9,27.54,578.25,Credit Card,5.0
+INV-1347,2025-08-17,B,Los Angeles,Normal,Male,Snacks & Bakery,6.6,4,1.32,27.72,Credit Card,8.7
+INV-1339,2025-08-18,A,New York,Member,Male,Groceries,7.47,4,1.49,31.37,Credit Card,9.0
+INV-1598,2025-12-07,D,Houston,Normal,Male,Personal Care,54.03,9,24.31,510.58,Digital Wallet,7.0
+INV-1180,2025-05-21,E,Miami,Normal,Male,Personal Care,27.09,9,12.19,256.0,Digital Wallet,8.0
+INV-1030,2025-01-09,A,New York,Normal,Male,Beverages,5.88,5,1.47,30.87,Debit Card,9.2
+INV-1406,2025-09-15,B,Los Angeles,Normal,Female,Household Supplies,21.3,1,1.07,22.37,Credit Card,7.9
+INV-1350,2025-08-31,C,Chicago,Member,Male,Household Supplies,54.57,8,21.83,458.39,Debit Card,5.7
+INV-1588,2025-12-26,A,New York,Normal,Male,Groceries,22.98,6,6.89,144.77,Credit Card,8.1
+INV-1117,2025-03-23,B,Los Angeles,Member,Male,Groceries,6.49,8,2.6,54.52,Credit Card,6.0
+INV-1007,2025-01-22,B,Los Angeles,Normal,Male,Personal Care,16.04,4,3.21,67.37,Credit Card,6.4
+INV-1332,2025-08-05,D,Houston,Member,Male,Snacks & Bakery,17.51,6,5.25,110.31,Debit Card,8.6
+INV-1564,2025-12-25,D,Houston,Member,Male,Beverages,16.66,3,2.5,52.48,Digital Wallet,9.0
+INV-1519,2025-11-10,A,New York,Normal,Female,Personal Care,14.17,3,2.13,44.64,Credit Card,7.9
+INV-1308,2025-07-17,D,Houston,Member,Female,Household Supplies,64.35,7,22.52,472.97,Cash,7.2
+INV-1316,2025-07-14,B,Los Angeles,Normal,Female,Snacks & Bakery,24.03,1,1.2,25.23,Cash,4.6
+INV-1070,2025-02-27,E,Miami,Member,Female,Beverages,13.22,10,6.61,138.81,Cash,6.5
+INV-1261,2025-06-30,E,Miami,Member,Male,Personal Care,43.36,7,15.18,318.7,Digital Wallet,6.3
+INV-1289,2025-07-04,A,New York,Normal,Female,Electronics,53.79,4,10.76,225.92,Debit Card,7.0
+INV-1207,2025-05-14,C,Chicago,Normal,Male,Personal Care,20.48,10,10.24,215.04,Cash,8.2
+INV-1012,2025-01-20,E,Miami,Member,Male,Personal Care,13.38,9,6.02,126.44,Digital Wallet,8.7
+INV-1218,2025-05-31,B,Los Angeles,Member,Male,Snacks & Bakery,6.33,10,3.17,66.47,Credit Card,8.6
+INV-1574,2025-12-11,B,Los Angeles,Member,Male,Personal Care,40.15,4,8.03,168.63,Digital Wallet,6.4
+INV-1359,2025-08-26,A,New York,Member,Female,Electronics,81.97,2,8.2,172.14,Digital Wallet,7.3
+INV-1342,2025-08-02,A,New York,Normal,Female,Electronics,78.27,4,15.65,328.73,Credit Card,5.6
+INV-1047,2025-02-22,E,Miami,Normal,Male,Personal Care,22.14,9,9.96,209.22,Digital Wallet,6.0
+INV-1424,2025-10-02,D,Houston,Normal,Female,Personal Care,37.13,8,14.85,311.89,Cash,6.4
+INV-1425,2025-10-15,A,New York,Normal,Male,Groceries,19.21,5,4.8,100.85,Debit Card,6.4
+INV-1213,2025-05-30,E,Miami,Normal,Female,Groceries,32.06,7,11.22,235.64,Digital Wallet,6.5
+INV-1121,2025-03-03,C,Chicago,Normal,Male,Groceries,18.34,3,2.75,57.77,Digital Wallet,5.5
+INV-1477,2025-10-20,E,Miami,Normal,Male,Groceries,21.43,3,3.21,67.5,Digital Wallet,8.7
+INV-1025,2025-01-28,A,New York,Member,Female,Groceries,21.04,1,1.05,22.09,Credit Card,4.8
+INV-1122,2025-03-27,D,Houston,Member,Male,Household Supplies,22.81,3,3.42,71.85,Digital Wallet,7.8
+INV-1002,2025-01-01,A,New York,Member,Male,Personal Care,41.65,9,18.74,393.59,Debit Card,7.1
+INV-1199,2025-05-07,D,Houston,Member,Female,Electronics,70.85,1,3.54,74.39,Credit Card,6.8
+INV-1298,2025-07-18,A,New York,Normal,Female,Beverages,8.88,9,4.0,83.92,Digital Wallet,8.0
+INV-1239,2025-06-05,C,Chicago,Member,Female,Personal Care,44.31,6,13.29,279.15,Credit Card,9.3
+INV-1255,2025-06-17,D,Houston,Member,Female,Groceries,37.53,7,13.14,275.85,Digital Wallet,9.4
+INV-1464,2025-10-18,A,New York,Normal,Male,Household Supplies,59.07,9,26.58,558.21,Cash,8.6
+INV-1484,2025-11-24,D,Houston,Normal,Male,Electronics,77.5,2,7.75,162.75,Cash,6.1
+INV-1110,2025-03-26,B,Los Angeles,Normal,Female,Personal Care,41.88,3,6.28,131.92,Cash,9.1
+INV-1245,2025-06-26,D,Houston,Normal,Male,Electronics,126.95,3,19.04,399.89,Credit Card,9.1
+INV-1177,2025-05-13,B,Los Angeles,Member,Female,Beverages,20.54,5,5.14,107.84,Digital Wallet,8.5
+INV-1048,2025-02-07,B,Los Angeles,Normal,Female,Electronics,84.22,2,8.42,176.86,Debit Card,8.5
+INV-1053,2025-02-28,A,New York,Member,Female,Personal Care,54.43,10,27.21,571.51,Credit Card,8.7
